@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #1a1a1a;
+  color: #eeeeee;
+  line-height: 1.6;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.navbar {
+  width: 100%;
+  background: #242424;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #333;
+  margin-bottom: 30px;
+}
+
+.navbar a {
+  color: #9db2ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.vin-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+input[type="text"] {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #2a2a2a;
+  color: white;
+  width: 100%;
+  max-width: 400px;
+}
+
+.check-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.check-btn:hover {
+  background-color: #0056b3;
+}
+
+.clear-btn {
+  background: transparent;
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #ff4d4d;
+  color: white;
+}
+
+.history-section {
+  margin-top: 40px;
+  background: #242424;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.history-item {
+  background: #333;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  font-family: monospace;
+}
+
+.variables-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.variables-list li {
+  background: #2a2a2a;
+  border-radius: 10px;
+  transition: transform 0.2s;
+  border: 1px solid #333;
+}
+
+.variables-list li:hover {
+  transform: translateY(-5px);
+  border-color: #444;
+}
+
+.variables-list a {
+  display: block;
+  padding: 20px;
+  color: #9db2ff;
+  text-decoration: none;
+}
+
+.description-card {
+  background: #242424;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: left;
+  margin-top: 20px;
+  border: 1px solid #333;
+}
